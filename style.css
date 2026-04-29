@@ -1,0 +1,400 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ozadje: #969696;
+  --bela: #ffffff;
+  --temna: #1f2933;
+  --besedilo: #4b5563;
+  --modra: #82bbfa;
+  --modra-temna: #5ea5f3;
+  --crta: #82bbfa;
+  --mehka: #cae3fe;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  background: var(--ozadje);
+  color: var(--temna);
+  line-height: 1.6;
+}
+
+.vsebnik {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.glava {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--crta);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+}
+
+.glava-ovoj {
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo-mali {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--modra);
+  margin-bottom: 3px;
+}
+
+.logo h1 {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--temna);
+}
+
+.navigacija ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.navigacija a {
+  text-decoration: none;
+  color: var(--temna);
+  font-size: 0.98rem;
+  transition: 0.25s ease;
+}
+
+.navigacija a:hover {
+  color: var(--modra);
+}
+
+.uvod {
+  padding: 90px 0 80px;
+  background:
+    linear-gradient(rgba(20, 29, 37, 0.72), rgba(20, 29, 37, 0.72)),
+    url("https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80")
+    center/cover no-repeat;
+  color: white;
+}
+
+.uvod-mreza {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.oznaka {
+  color: var(--modra);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.82rem;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.uvod h2 {
+  font-size: clamp(2.5rem, 2vw, 3rem);
+  line-height: 1.1;
+  margin-bottom: 20px;
+  max-width: 760px;
+}
+
+.naslov {
+  padding-bottom: 60px;
+}
+
+.gumbi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.gumb {
+  display: inline-block;
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: 0.25s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.zlati {
+  background: var(--modra);
+  color: white;
+}
+
+.zlati:hover {
+  background: var(--modra-temna);
+}
+
+.obroba {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: white;
+  background: transparent;
+}
+
+.obroba:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.kartica {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 22px;
+  padding: 28px;
+  backdrop-filter: blur(6px);
+}
+
+.kartica h3 {
+  margin-bottom: 18px;
+  font-size: 1.3rem;
+}
+
+.kartica ul {
+  padding-left: 18px;
+}
+
+.kartica li {
+  margin-bottom: 10px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.predstavitev {
+  padding: 10px 0;
+  background: #e0dcdc;
+}
+
+.predstavitev-mreza {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.slika {
+  min-height: 420px;
+  border-radius: 24px;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(28, 37, 46, 0.25), rgba(28, 37, 46, 0.25)),
+    url("https://cdn.kme.si/public/images-cache/1200xX/2014/09/25/7977fe376081b13642f335d804c42e9b/542531aaa1dea/7977fe376081b13642f335d804c42e9b.jpeg")
+    center/cover no-repeat;
+  display: flex;
+  align-items: end;
+  justify-content: start;
+}
+
+.placeholder {
+  margin: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--temna);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.besedilo h2,
+.naslov-sekcije h2,
+.kontakt-podatki h2 {
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  margin-bottom: 18px;
+  line-height: 1.15;
+}
+
+.Naslov-pD{
+	color:white;
+	text-align:left;
+	
+}
+
+.besedilo p {
+  color: var(--besedilo);
+  margin-bottom: 16px;
+}
+
+.storitve {
+  padding: 90px 0;
+/*background:var(--ozadje);*/
+    background:
+    url("https://www.dailydispatch.co.za/resizer/v2/E2HCISANEFIDNMNDDGICBZJB3M.jpg?auth=7e013b617ed6596bcfba44b359fe480a673018712b90bcea21eaaa0c4377e674&width=800&height=533&smart=true")
+    center/cover no-repeat;
+	opacity: 0.7;
+}
+
+.naslov-sekcije {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 42px;
+}
+
+.naslov-sekcije p:last-child {
+  color: #d8e7f8;
+}
+
+.storitve-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding:5px;
+  padding-left:200px;
+}
+
+.seznam-storitev {
+  padding: 0;
+  display: grid;
+}
+
+.seznam-storitev li {
+  padding: 3px;
+  transition: 0.25s;
+  cursor: pointer;
+  color:white;
+}
+
+.desno-povezava {
+  width: 320px;
+  background:#e0dcdc;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.desno-povezava h3 {
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  color: var(--temna);
+}
+
+.kontakt-sekcija {
+  padding: 90px 0;
+  background:#e0dcdc ;
+}
+
+.kontakt-mreza {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+}
+
+.kontakt-podatki {
+  max-width: 700px;
+}
+
+.kontakt-podatki p {
+  color: var(--besedilo);
+}
+
+.kontakt-okvir {
+  margin-top: 24px;
+  background: var(--mehka);
+  border: 1px solid var(--crta);
+  border-radius: 20px;
+  padding: 24px;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.kontakt-okvir p {
+  margin-bottom: 10px;
+}
+
+.noga {
+  background: #1b242d;
+  color: rgba(255, 255, 255, 0.9);
+  padding: 36px 0;
+}
+
+.noga-ovoj {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.noga-ovoj h3 {
+  margin-bottom: 8px;
+}
+
+.noga-kontakt p {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 980px) {
+  .uvod-mreza,
+  .predstavitev-mreza,
+  .storitve-flex {
+    grid-template-columns: 1fr;
+  }
+
+  .storitve-flex {
+    flex-direction: column;
+  }
+
+  .desno-povezava {
+    width: 100%;
+  }
+
+  .navigacija ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: 680px) {
+  .glava-ovoj {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 0;
+  }
+
+  .navigacija ul {
+    justify-content: flex-start;
+  }
+
+  .uvod {
+    padding: 72px 0 60px;
+  }
+
+  .gumbi {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .Stiki{
+	  background:
+  }
+
+  .gumb {
+    width: 100%;
+    text-align: center;
+  }
+
+  .kontakt-okvir {
+    text-align: left;
+  }
+
+  .storitve-flex {
+    padding: 24px;
+    gap: 30px;
+  }
+}
